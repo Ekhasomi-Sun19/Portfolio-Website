@@ -1,0 +1,110 @@
+.clubs-carousel-section {
+  padding: 5rem 0;
+  background: linear-gradient(to right, #041c33, #020f1a);
+  overflow: hidden;
+}
+
+.clubs-carousel-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+}
+
+.clubs-carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  margin-top: 2rem;
+}
+
+.clubs-track {
+  display: flex;
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); /* Move left by half the width (since we duplicated the items) */
+  }
+}
+
+.club-item {
+  flex: 0 0 200px;
+  margin: 0 2rem;
+  text-align: center;
+}
+
+.club-logo-container {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.club-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.club-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.club-country {
+  font-size: 0.9rem;
+  color: #B38A58;
+}
+
+/* Pause animation on hover */
+.clubs-carousel:hover .clubs-track {
+  animation-play-state: paused;
+}
+
+@media (max-width: 768px) {
+  .club-item {
+    flex: 0 0 150px;
+    margin: 0 1rem;
+  }
+  
+  .club-logo-container {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .club-name {
+    font-size: 1rem;
+  }
+}

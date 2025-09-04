@@ -1,0 +1,54 @@
+/* Card styles with new color scheme */
+.card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(46, 93, 75, 0.2); /* Dark green with opacity */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: rgba(46, 93, 75, 0.4); /* Dark green with higher opacity */
+}
+
+.card-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(46, 93, 75, 0.2); /* Dark green with opacity */
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.card-subtitle {
+  font-size: 0.875rem;
+  color: #B38A58; /* Bronze */
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(46, 93, 75, 0.2); /* Dark green with opacity */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Card with accent border */
+.card-accent {
+  border-top: 4px solid #2E5D4B; /* Dark green */
+}
+
+/* Card with hover accent */
+.card-hover-accent:hover {
+  border-color: #B38A58; /* Bronze */
+}

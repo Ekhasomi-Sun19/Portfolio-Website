@@ -1,0 +1,268 @@
+.football-tryout-section {
+  padding: 6rem 0;
+  background: linear-gradient(to right, #020f1a, #041c33);
+  position: relative;
+  overflow: hidden;
+}
+
+.football-tryout-section::before {
+  content: "";
+  position: absolute;
+  top: -30%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(179, 138, 88, 0.1) 0%, rgba(179, 138, 88, 0.05) 50%, transparent 70%);
+  filter: blur(60px);
+  z-index: 0;
+}
+
+.football-tryout-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+}
+
+.football-tryout-content {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.tryout-text-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.tryout-text-card.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.tryout-card-content {
+  padding: 2.5rem;
+}
+
+.tryout-card-title {
+  font-size: 1.8rem;
+  color: #B38A58;
+  margin-bottom: 2rem;
+}
+
+.tryout-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tryout-step {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #B38A58, #D4AF37);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #000;
+  flex-shrink: 0;
+}
+
+.step-content h4 {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.step-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+
+.tryout-button {
+  margin-top: 2rem;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+  color: #000;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+}
+
+.tryout-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(179, 138, 88, 0.3);
+}
+
+.button-arrow {
+  transition: transform 0.3s ease;
+}
+
+.tryout-button:hover .button-arrow {
+  transform: translateX(5px);
+}
+
+.tryout-image-container {
+  flex: 1;
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.tryout-image-container.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.tryout-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.tryout-image-container:hover .tryout-image {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, transparent 50%);
+}
+
+.image-badge {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+  color: #000;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 5px 15px rgba(179, 138, 88, 0.3);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 992px) {
+  .football-tryout-content {
+    flex-direction: column-reverse;
+    gap: 2rem;
+  }
+  
+  .tryout-text-card, .tryout-image-container {
+    width: 100%;
+  }
+  
+  .tryout-card-title {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .football-tryout-section {
+    padding: 4rem 0;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .tryout-card-content {
+    padding: 1.5rem;
+  }
+  
+  .tryout-card-title {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .tryout-steps {
+    gap: 1.5rem;
+  }
+  
+  .step-content h4 {
+    font-size: 1.1rem;
+  }
+  
+  .step-content p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.75rem;
+  }
+  
+  .tryout-step {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .step-number {
+    margin-bottom: 0.5rem;
+  }
+}

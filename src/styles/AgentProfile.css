@@ -1,0 +1,294 @@
+.agent-profile-page {
+  background: linear-gradient(to right, #020f1a, #041c33);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.agent-profile-main {
+  padding-top: 80px; /* Account for fixed header */
+}
+
+.agent-profile-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Agent Header */
+.agent-header {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.agent-image-container {
+  flex: 0 0 300px;
+  position: relative;
+}
+
+.agent-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border: 3px solid #B38A58;
+}
+
+.agent-header-content {
+  flex: 1;
+}
+
+.agent-name {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.agent-title {
+  font-size: 1.5rem;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+
+.agent-stats {
+  display: flex;
+  gap: 2rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #B38A58;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #d1d5db;
+}
+
+/* Bio Section */
+.agent-bio-section {
+  margin-bottom: 4rem;
+}
+
+.agent-bio-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.agent-bio-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+}
+
+.agent-bio-section p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #d1d5db;
+  margin-bottom: 1.5rem;
+}
+
+/* Services Section */
+.agent-services-section {
+  margin-bottom: 4rem;
+}
+
+.agent-services-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.agent-services-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(179, 138, 88, 0.2);
+  border-radius: 10px;
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  border-color: rgba(179, 138, 88, 0.5);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #B38A58;
+}
+
+.service-card p {
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+/* Contact Section */
+.agent-contact-section {
+  background: rgba(179, 138, 88, 0.05);
+  border-radius: 10px;
+  padding: 3rem;
+  text-align: center;
+}
+
+.agent-contact-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.agent-contact-section p {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.email-button {
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+  color: #000000;
+}
+
+.email-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(179, 138, 88, 0.3);
+}
+
+.phone-button {
+  background: transparent;
+  border: 2px solid #B38A58;
+  color: #B38A58;
+}
+
+.phone-button:hover {
+  background: rgba(179, 138, 88, 0.1);
+  transform: translateY(-5px);
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .agent-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .agent-image-container {
+    flex: 0 0 auto;
+    width: 250px;
+    margin: 0 auto;
+  }
+  
+  .agent-stats {
+    justify-content: center;
+  }
+  
+  .agent-bio-section h2::after,
+  .agent-services-section h2::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .agent-bio-section,
+  .agent-services-section {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .agent-name {
+    font-size: 2.5rem;
+  }
+  
+  .agent-title {
+    font-size: 1.3rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .contact-buttons {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .agent-profile-container {
+    padding: 2rem 1rem;
+  }
+  
+  .agent-name {
+    font-size: 2rem;
+  }
+  
+  .agent-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .agent-contact-section {
+    padding: 2rem 1rem;
+  }
+}

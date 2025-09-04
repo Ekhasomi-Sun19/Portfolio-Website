@@ -1,0 +1,356 @@
+/* Global Responsive Styles */
+
+/* Base styles for all screen sizes */
+html {
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container adjustments */
+.container, 
+.content-container,
+.section-container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Global section padding adjustments */
+section {
+  padding: 3rem 1rem;
+}
+
+/* Large Desktop (1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* Desktop (992px to 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+/* Tablet (768px to 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .container {
+    max-width: 720px;
+  }
+  
+  html {
+    font-size: 15px;
+  }
+}
+
+/* Mobile Landscape (576px to 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  html {
+    font-size: 15px;
+  }
+  
+  #root {
+    padding: 1rem;
+  }
+  
+  section {
+    padding: 2.5rem 1rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile Portrait (up to 575px) - Phone size specific fixes */
+@media (max-width: 575px) {
+  /* Root and container adjustments */
+  html {
+    font-size: 14px;
+  }
+  
+  #root {
+    padding: 0;
+    max-width: 100%;
+  }
+  
+  .container, 
+  .content-container,
+  .section-container {
+    padding: 0 15px;
+  }
+  
+  /* Header adjustments */
+  header {
+    padding: 0.5rem;
+  }
+  
+  .header-container {
+    padding: 0 10px;
+  }
+  
+  .logo-image {
+    height: 40px;
+  }
+  
+  /* Section spacing and sizing */
+  section {
+    padding: 2rem 0.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* Card and grid adjustments */
+  .card {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .grid-container,
+  .values-grid,
+  .agents-grid,
+  .content-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  /* Button sizing */
+  .btn, 
+  .contact-btn, 
+  .action-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Text adjustments */
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.2rem;
+  }
+  
+  p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  
+  /* Hero section adjustments */
+  .hero-section {
+    padding: 2rem 1rem;
+    min-height: auto;
+  }
+  
+  .hero-content {
+    width: 100%;
+  }
+  
+  /* Footer adjustments */
+  .footer-container {
+    padding: 1.5rem 1rem;
+    flex-direction: column;
+  }
+  
+  .footer-links {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .social-links {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  
+  /* Form adjustments */
+  .form-container {
+    padding: 1.5rem 1rem;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  input, select, textarea {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Clubs carousel adjustments */
+  .club-item {
+    flex: 0 0 130px;
+    margin: 0 0.75rem;
+  }
+  
+  .club-logo-container {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .club-name {
+    font-size: 0.9rem;
+  }
+  
+  .club-country {
+    font-size: 0.8rem;
+  }
+  
+  /* Agent profile adjustments */
+  .agent-profile-container {
+    padding: 1.5rem 0.75rem;
+  }
+  
+  .agent-image-container {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .agent-name {
+    font-size: 1.75rem;
+  }
+  
+  .agent-title {
+    font-size: 1.1rem;
+  }
+  
+  /* Privacy policy adjustments */
+  .privacy-policy-container {
+    padding: 1.5rem 1rem;
+  }
+  
+  .policy-section {
+    padding: 1.25rem;
+  }
+}
+
+/* Fix for mobile menu */
+@media (max-width: 768px) {
+  .mobile-menu {
+    width: 100%;
+    top: 60px;
+  }
+  
+  .mobile-menu a {
+    padding: 0.75rem 0;
+  }
+  
+  .mobile-menu-toggle {
+    right: 15px;
+    top: 15px;
+  }
+}
+
+/* Utility classes for responsive layouts */
+.d-none {
+  display: none !important;
+}
+
+.d-block {
+  display: block !important;
+}
+
+.d-flex {
+  display: flex !important;
+}
+
+@media (min-width: 576px) {
+  .d-sm-none {
+    display: none !important;
+  }
+  .d-sm-block {
+    display: block !important;
+  }
+  .d-sm-flex {
+    display: flex !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .d-md-none {
+    display: none !important;
+  }
+  .d-md-block {
+    display: block !important;
+  }
+  .d-md-flex {
+    display: flex !important;
+  }
+}
+
+@media (min-width: 992px) {
+  .d-lg-none {
+    display: none !important;
+  }
+  .d-lg-block {
+    display: block !important;
+  }
+  .d-lg-flex {
+    display: flex !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .d-xl-none {
+    display: none !important;
+  }
+  .d-xl-block {
+    display: block !important;
+  }
+  .d-xl-flex {
+    display: flex !important;
+  }
+}
+
+/* Responsive grid system */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col {
+  position: relative;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+/* Responsive text alignment */
+.text-center-xs {
+  text-align: center;
+}
+
+@media (min-width: 576px) {
+  .text-center-xs {
+    text-align: left;
+  }
+}

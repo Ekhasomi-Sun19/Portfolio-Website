@@ -1,0 +1,111 @@
+.football-business-section {
+  padding: 5rem 0;
+  background: linear-gradient(to right, #041c33, #020f1a);
+}
+
+.football-business-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+}
+
+.business-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.business-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(179, 138, 88, 0.2);
+  border-radius: 10px;
+  padding: 2.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.business-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  border-color: rgba(179, 138, 88, 0.5);
+}
+
+.business-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.business-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #B38A58;
+}
+
+.business-card p {
+  color: #d1d5db;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.partner-cta {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.partner-button {
+  display: inline-block;
+  background: linear-gradient(90deg, #B38A58, #D4AF37);
+  color: #000;
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(179, 138, 88, 0.3);
+}
+
+.partner-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(179, 138, 88, 0.4);
+}
+
+.button-arrow {
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.partner-button:hover .button-arrow {
+  transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .business-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
